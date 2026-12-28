@@ -1,5 +1,10 @@
 # user-story-ac-writer · BA Zone
 
+> **Skill miễn phí của Phúc NT · BA Zone.** Không được bán lại (xem [LICENSE](LICENSE)). Nếu bạn phải trả tiền để có skill này, hãy [báo cho BA Zone](https://www.facebook.com/congdongbusinessanalyst.vietnam.bazone).
+> Bạn cần cài **đủ toàn bộ thư mục**, thiếu file thì skill chạy không tối ưu. Cần hỗ trợ, hãy [inbox page BA Zone](https://www.facebook.com/congdongbusinessanalyst.vietnam.bazone).
+>
+> *Free skill by Phúc NT · BA Zone. Resale is not allowed. Install the whole folder; for help, message the page.*
+
 > Skill Claude AI giúp BA/PO viết User Story và Acceptance Criteria đạt 
 > chuẩn INVEST + Given-When-Then, sẵn sàng cho dev estimate và QA viết test case.
 >
@@ -121,14 +126,14 @@ Pull requests welcome. Khi đóng góp:
 
 ## 📝 License
 
-MIT License — xem file [LICENSE](LICENSE)
+BA Zone Community License: dùng miễn phí, không được bán lại. Xem [LICENSE](LICENSE).
 
 ## 👤 Tác giả & Attribution
 
 Phát triển bởi **Phúc NT** · [BA Zone](https://bazone.org)  
 
 Đây là sp của **BA Zone**. Bạn được tự do sử dụng và fork repo này
-theo điều khoản MIT License, với điều kiện **giữ nguyên thông tin tác giả** 
+theo BA Zone Community License (không được bán lại), với điều kiện **giữ nguyên thông tin tác giả** 
 (Phúc NT / BA Zone) trong mọi bản phân phối lại.
 
 Vui lòng **không** xóa attribution hoặc tái phân phối repo này dưới tên khác 
