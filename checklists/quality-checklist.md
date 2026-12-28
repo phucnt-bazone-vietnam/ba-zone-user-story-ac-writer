@@ -3,7 +3,7 @@
 > Skill phải tự kiểm tra theo checklist này trước khi xuất output cuối cùng.
 > Nếu fail bất kỳ mục nào → fix trước khi trả về cho user.
 >
-> Biên soạn bởi **Phúc NT** · BA Zone · Digital School
+> Biên soạn bởi **Phúc NT** · BA Zone
 
 ---
 
@@ -39,8 +39,8 @@
 | Small - ≤ 5 ngày dev work | [ ] | |
 | Testable - QA viết được test case | [ ] | |
 
-**Nếu có ⚠️ ở Small**: đề xuất split thành các story con  
-**Nếu có ⚠️ ở Estimable**: đề xuất tạo Spike story trước
+**Nếu có ⚠ ở Small**: đề xuất split thành các story con  
+**Nếu có ⚠ ở Estimable**: đề xuất tạo Spike story trước
 
 ---
 
@@ -140,5 +140,5 @@ Khi mọi checklist đã pass, format output theo cấu trúc:
 ```
 
 ---
-*Biên soạn bởi **Phúc NT** · BA Zone · Digital School*  
+*Biên soạn bởi **Phúc NT** · BA Zone*  
 *Vui lòng dẫn nguồn khi sử dụng hoặc chia sẻ tài liệu này.*

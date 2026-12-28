@@ -1,11 +1,11 @@
 # User Story Template · BA Zone
 
-> Template chuẩn của **BA Zone** · Digital School  
+> Template chuẩn của **BA Zone**  
 > Biên soạn bởi **Phúc NT**
 
 ## US-[FEATURE-CODE]-[NUMBER]: [Tiêu đề ngắn gọn]
 
-**As a** [persona cụ thể - không dùng "user" chung chung; ví dụ: học viên Digital School đã xác thực email]
+**As a** [persona cụ thể - không dùng "user" chung chung; ví dụ: học viên BA Zone đã xác thực email]
 
 **I want to** [hành động cụ thể, đo lường được]
 
@@ -24,7 +24,7 @@
 
 ### INVEST Self-check
 
-| Tiêu chí | ✅/⚠️ | Ghi chú |
+| Tiêu chí | ✅/⚠ | Ghi chú |
 |----------|------|---------|
 | **I**ndependent | | |
 | **N**egotiable | | |
@@ -47,4 +47,4 @@
 - 
 
 ---
-*BA Zone · Digital School — by Phúc NT*
+*BA Zone — by Phúc NT*

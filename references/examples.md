@@ -1,10 +1,10 @@
-# Ví dụ User Story + AC mẫu cho EdTech & Digital School
+# Ví dụ User Story + AC mẫu cho EdTech
 
 > 7 ví dụ thực tế từ các domain phổ biến trong sản phẩm giáo dục trực tuyến:
 > đăng ký học, thanh toán, theo dõi tiến độ, mentor, chứng chỉ,
 > live class, và quản lý doanh nghiệp đối tác.
 >
-> Biên soạn bởi **Phúc NT** cho chương trình đào tạo **Digital School** 
+> Biên soạn bởi **Phúc NT** cho chương trình đào tạo 
 > của **BA Zone** — cộng đồng Business Analyst & Product Owner Việt Nam.
 >
 > Tên thương hiệu được generic hóa: Platform X, Partner X, Provider X...
@@ -21,7 +21,7 @@
 
 **INVEST Self-check:**
 
-| Tiêu chí | ✅/⚠️ | Ghi chú |
+| Tiêu chí | ✅/⚠ | Ghi chú |
 |----------|------|---------|
 | Independent | ✅ | Liên kết ví đã có (story riêng) |
 | Negotiable | ✅ | Chưa cố định payment gateway |
@@ -58,7 +58,7 @@
 
 ### US-MENTOR-BOOK-001: Đặt lịch tư vấn 1-on-1 với Mentor BA Zone
 
-**As a** học viên Digital School đang theo học chương trình BA Advanced
+**As a** học viên BA Zone đang theo học chương trình BA Advanced
 **I want to** đặt lịch tư vấn 1-on-1 với mentor có chuyên môn phù hợp
 **So that** nhận được hướng dẫn cụ thể cho bài tập thực hành mà không cần chờ buổi học chung
 
@@ -118,7 +118,7 @@
 
 ## Ví dụ 4: Cấp phát chứng chỉ hoàn thành khóa học
 
-### US-CERT-001: Cấp chứng chỉ hoàn thành khóa học cho học viên Digital School
+### US-CERT-001: Cấp chứng chỉ hoàn thành khóa học cho học viên BA Zone
 
 **As a** học viên vừa hoàn thành 100% khóa học và đạt điểm kiểm tra cuối khóa
 **I want to** nhận chứng chỉ hoàn thành có tên tôi, tên khóa học và mã xác thực
@@ -239,7 +239,7 @@
 ## Patterns rút ra từ 7 ví dụ trên
 
 1. **Persona luôn cụ thể**: không bao giờ "user" chung, luôn có context 
-   (học viên Digital School đang theo học BA Advanced, HR Manager đã ký hợp đồng...)
+   (học viên BA Zone đang theo học BA Advanced, HR Manager đã ký hợp đồng...)
 
 2. **Goal đo lường được**: có số liệu cụ thể (50 nhân viên, ≥ 70% điểm, 500 ký tự)
 
@@ -258,5 +258,5 @@
 
 ---
 
-*Biên soạn bởi **Phúc NT** · BA Zone · Digital School*  
+*Biên soạn bởi **Phúc NT** · BA Zone*  
 *Vui lòng dẫn nguồn khi sử dụng hoặc chia sẻ tài liệu này.*

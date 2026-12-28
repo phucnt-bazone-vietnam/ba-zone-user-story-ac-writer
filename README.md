@@ -3,7 +3,7 @@
 > Skill Claude AI giúp BA/PO viết User Story và Acceptance Criteria đạt 
 > chuẩn INVEST + Given-When-Then, sẵn sàng cho dev estimate và QA viết test case.
 >
-> Phát triển bởi **Phúc NT** trong khuôn khổ chương trình **Digital School** 
+> Phát triển bởi **Phúc NT** trong khuôn khổ chương trình đào tạo
 > của **BA Zone** — cộng đồng Business Analyst & Product Owner Việt Nam.
 
 ---
@@ -15,7 +15,7 @@
 - ✅ Tự động self-check chất lượng trước khi xuất
 - ✅ Hỗ trợ 3 mode: viết mới / refine US sẵn có / bổ sung AC
 - ✅ Đề xuất split khi story quá lớn
-- ✅ 7 ví dụ mẫu cho domain EdTech & Digital School (đã generic hóa tên thương hiệu)
+- ✅ 7 ví dụ mẫu cho domain EdTech (đã generic hóa tên thương hiệu)
 
 ## 📁 Cấu trúc
 
@@ -27,7 +27,7 @@ user-story-ac-writer/
 │   └── ac-template.md                # Template AC Gherkin
 ├── references/
 │   ├── invest-criteria.md            # Giải thích INVEST chi tiết
-│   └── examples.md                   # 7 ví dụ EdTech / Digital School
+│   └── examples.md                   # 7 ví dụ EdTech
 └── checklists/
     └── quality-checklist.md          # Self-review trước khi xuất
 ```
@@ -63,7 +63,7 @@ Skill sẽ tự kích hoạt khi user nói:
 ```markdown
 ## US-MENTOR-BOOK-001: Đặt lịch tư vấn 1-on-1 với Mentor BA Zone
 
-**As a** học viên Digital School đang theo học chương trình BA Advanced
+**As a** học viên BA Zone đang theo học chương trình BA Advanced
 **I want to** đặt lịch tư vấn 1-on-1 với mentor có chuyên môn phù hợp
 **So that** nhận được hướng dẫn cụ thể cho bài tập mà không cần chờ buổi học chung
 
@@ -83,13 +83,13 @@ Skill sẽ tự kích hoạt khi user nói:
 ...
 ```
 
-## 🛠️ Tùy chỉnh theo domain công ty
+## 🛠 Tùy chỉnh theo domain công ty
 
 Sau khi test xong skill với các ví dụ mặc định, bạn có thể điều chỉnh nội dung để skill hoạt động tốt hơn với domain nghiệp vụ của công ty mình:
 
 ### 1. Cập nhật ví dụ trong `references/examples.md`
 
-Thay thế các ví dụ EdTech / Digital School hiện có bằng ví dụ từ domain thực tế của công ty bạn (e-commerce, fintech, healthcare, logistics, v.v.). Khi Claude đọc ví dụ quen thuộc với domain của bạn, output sẽ tự nhiên bám sát ngữ cảnh nghiệp vụ hơn.
+Thay thế các ví dụ EdTech hiện có bằng ví dụ từ domain thực tế của công ty bạn (e-commerce, fintech, healthcare, logistics, v.v.). Khi Claude đọc ví dụ quen thuộc với domain của bạn, output sẽ tự nhiên bám sát ngữ cảnh nghiệp vụ hơn.
 
 ```
 # Ví dụ: Nếu công ty bạn làm e-commerce
@@ -125,7 +125,7 @@ MIT License — xem file [LICENSE](LICENSE)
 
 ## 👤 Tác giả & Attribution
 
-Phát triển bởi **Phúc NT** · [BA Zone](https://bazone.org) · Digital School  
+Phát triển bởi **Phúc NT** · [BA Zone](https://bazone.org)  
 
 Đây là sp của **BA Zone**. Bạn được tự do sử dụng và fork repo này
 theo điều khoản MIT License, với điều kiện **giữ nguyên thông tin tác giả** 

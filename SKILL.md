@@ -25,14 +25,14 @@ source: https://github.com/ba-zone
 ---
 
 # User Story & Acceptance Criteria Writer
-> by **Phúc NT** — BA Zone & Digital School
+> by **Phúc NT** — BA Zone
 
 ## Mục đích
 Skill này giúp BA/PO viết User Story và Acceptance Criteria đạt chuẩn 
 chất lượng cao, sẵn sàng cho dev estimate và QA viết test case.
 
 Được phát triển bởi **Phúc NT** trong khuôn khổ chương trình đào tạo 
-**Digital School** của **BA Zone** — cộng đồng BA/PO Việt Nam.
+**BA Zone** — cộng đồng BA/PO Việt Nam.
 
 ## Workflow chuẩn
 
@@ -109,14 +109,14 @@ Mỗi US cần **tối thiểu 3 AC**, format Given-When-Then:
 Trình bày theo format:
 
 1. User Story (3 dòng As a / I want / So that)
-2. INVEST Self-check (bảng đánh giá 6 tiêu chí với ✅/⚠️)
+2. INVEST Self-check (bảng đánh giá 6 tiêu chí với ✅/⚠)
 3. Acceptance Criteria (đánh số AC1, AC2, AC3...)
 4. Notes (nếu có dependency, assumption, hoặc câu hỏi cần PO làm rõ)
 5. Yêu cầu xem lại toàn bộ tài liệu trước khi xuất tài liệu. Hỏi định dạng tài liệu để user xác nhận trước khi xuất. 
 
 ## Anti-patterns - KHÔNG làm những điều sau
 
-❌ **Persona generic**: "As a user" → ✅ "As a học viên Digital School 
+❌ **Persona generic**: "As a user" → ✅ "As a học viên BA Zone 
    đã đăng ký khóa học và xác thực email"
    
 ❌ **Goal vague**: "I want to manage profile" → ✅ "I want to update 
@@ -157,9 +157,9 @@ Pattern split phổ biến:
 - `templates/user-story-template.md` - template trống điền vào
 - `templates/ac-template.md` - template AC chuẩn Gherkin
 - `references/invest-criteria.md` - giải thích sâu INVEST
-- `references/examples.md` - 7 ví dụ mẫu cho EdTech & Digital School
+- `references/examples.md` - 7 ví dụ mẫu cho EdTech
 - `checklists/quality-checklist.md` - checklist self-review trước khi xuất
 
 ---
-*Skill được phát triển bởi Phúc NT · BA Zone · Digital School*  
+*Skill được phát triển bởi Phúc NT · BA Zone*  
 *Vui lòng giữ nguyên attribution khi chia sẻ hoặc fork repo này.*

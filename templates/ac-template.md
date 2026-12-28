@@ -3,7 +3,7 @@
 > Format: Given-When-Then (Gherkin syntax)  
 > Tối thiểu 3 AC cho mỗi User Story: Happy path + Edge case + Negative path
 >
-> Template chuẩn của **BA Zone** · Digital School — by **Phúc NT**
+> Template chuẩn của **BA Zone** — by **Phúc NT**
 
 ---
 
@@ -54,5 +54,5 @@
 - [ ] QA có thể viết test case từ AC này
 
 ---
-*BA Zone · Digital School — by Phúc NT*
+*BA Zone — by Phúc NT*
 

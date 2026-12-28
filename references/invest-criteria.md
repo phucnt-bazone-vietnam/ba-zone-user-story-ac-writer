@@ -3,7 +3,7 @@
 > INVEST là bộ 6 tiêu chí do Bill Wake đề xuất năm 2003, dùng để đánh giá 
 > chất lượng User Story trong Agile/Scrum.
 >
-> Tài liệu này được biên soạn bởi **Phúc NT** cho chương trình **Digital School**
+> Tài liệu này được biên soạn bởi **Phúc NT** cho chương trình 
 > của **BA Zone** — cộng đồng Business Analyst & Product Owner Việt Nam.
 
 ---
@@ -29,7 +29,7 @@ Tránh phụ thuộc cứng giữa các story.
 - Tách dependency ra thành story riêng + đặt ưu tiên trước
 - Dùng mock data / stub để test độc lập
 
-### Ví dụ (Digital School)
+### Ví dụ (BA Zone)
 
 ❌ **Vi phạm**: 
 - US-1: Tạo tài khoản học viên
@@ -62,7 +62,7 @@ Story là "lời mời thảo luận", không phải hợp đồng cứng. Chi t
 - Đẩy chi tiết "how" sang AC hoặc tech design doc
 - Dùng wireframe thay vì pixel-perfect mockup ở giai đoạn story
 
-### Ví dụ (Digital School)
+### Ví dụ (BA Zone)
 
 ❌ **Vi phạm**:
 "As a học viên, I want to login using a 256-bit AES encrypted JWT token stored 
@@ -96,7 +96,7 @@ Không có story "vì kỹ thuật yêu cầu".
 - Tech debt nên đóng gói thành story có giá trị business (giảm bug, tăng tốc)
 - Hỏi "Why?" 5 lần để tìm giá trị thật
 
-### Ví dụ (Digital School)
+### Ví dụ (BA Zone)
 
 ❌ **Vi phạm**:
 "As a developer, I want to upgrade video player từ v2 lên v4 so that 
@@ -130,7 +130,7 @@ cần chính xác tuyệt đối).
 - Bổ sung context, constraint, tham khảo
 - Chia nhỏ phần unknown ra để cô lập rủi ro
 
-### Ví dụ (Digital School)
+### Ví dụ (BA Zone)
 
 ❌ **Vi phạm**:
 "As a học viên, I want AI gợi ý lộ trình học phù hợp với tôi" 
@@ -168,7 +168,7 @@ Story đủ nhỏ để hoàn thành trong 1 sprint (thường 1-3 ngày làm vi
 5. **Theo workflow step**: Đăng ký → Thanh toán → Enroll → Học
 6. **Theo platform**: Web / Mobile App / API
 
-### Ví dụ (Digital School)
+### Ví dụ (BA Zone)
 
 ❌ **Vi phạm**:
 "As a học viên, I want to quản lý profile của tôi (xem, sửa tên, đổi mật khẩu, 
@@ -204,7 +204,7 @@ Story phải có AC rõ ràng, đo lường được, để QA viết test case 
 - Đo lường: số liệu, trạng thái, message text cụ thể
 - Định nghĩa "Done" rõ ràng
 
-### Ví dụ (Digital School)
+### Ví dụ (BA Zone)
 
 ❌ **Vi phạm**:
 "AC: Hệ thống phải phản hồi nhanh và hiển thị thông báo lỗi thân thiện"
@@ -236,5 +236,5 @@ And gửi email cảnh báo đến địa chỉ đã đăng ký"
 - Atlassian Agile Coach - User Story Best Practices
 
 ---
-*Biên soạn bởi **Phúc NT** · BA Zone · Digital School*  
+*Biên soạn bởi **Phúc NT** · BA Zone*  
 *Vui lòng dẫn nguồn khi sử dụng hoặc chia sẻ tài liệu này.*
